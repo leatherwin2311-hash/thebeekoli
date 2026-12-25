@@ -1,0 +1,31 @@
+# Beekoli storefront (static Next.js export) on Hostinger / LiteSpeed
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+# One canonical host: https://thebeekoli.com
+RewriteCond %{HTTP_HOST} ^www\.thebeekoli\.com$ [NC]
+RewriteRule ^(.*)$ https://thebeekoli.com/$1 [R=301,L]
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://thebeekoli.com/$1 [R=301,L]
+# Trailing slash for page URLs (/products/x -> /products/x/)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{2,5}$
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^(.*)$ /$1/ [R=301,L]
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  # Hashed build files never change: cache for a year
+  <If "%{REQUEST_URI} =~ m#^/_next/static/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+  <FilesMatch "\.(jpg|jpeg|png|webp|avif|svg|mp4|webm|ico)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "\.(html|txt|xml|tsv)$">
+    Header set Cache-Control "public, max-age=300"
+  </FilesMatch>
+</IfModule>
