@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3bd_0t3eamnq1.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+d:I[97367,["$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3"],"$13"]
+15:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"crumbs","children":[["$","$Lc",null,{"href":"/","children":"Home"}]," / ","Track your order"]}],["$","article",null,{"className":"prose","children":[["$","h1",null,{"children":"Track your order"}],["$","p",null,{"children":["$","a",null,{"className":"btn btn-primary","href":"https://shop.thebeekoli.com/track-order/","rel":"nofollow","children":"Track my order"}]}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>Enter your order number and the email address you used at checkout to see your order status and tracking number. You'll also find the tracking link in your shipping confirmation email.</p><p>[woocommerce_order_tracking]</p><h2>Good to know</h2><ul><li>Orders are processed in 1 to 3 business days, then delivered in the time shown on the product page (3 to 11 business days).</li><li>A tracking number can take up to 24 hours to show updates after it's created.</li><li>If your order hasn't arrived within 15 business days of shipping, <a href=\"/pages/contact/\">contact us</a> and we'll send a replacement or a full refund.</li></ul>"}}]]}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"track-order","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"pages","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#161616"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Track your order | Beekoli Store"}],["$","meta","1",{"name":"description","content":"Track your Beekoli Store order with your order number and the email address you used at checkout."}],["$","link","2",{"rel":"canonical","href":"https://thebeekoli.com/pages/track-order/"}],["$","meta","3",{"property":"og:title","content":"Track your order | Beekoli Store"}],["$","meta","4",{"property":"og:description","content":"Track your Beekoli Store order with your order number and the email address you used at checkout."}],["$","meta","5",{"property":"og:site_name","content":"Beekoli Store"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:image","content":"https://thebeekoli.com/brand/share-1200x630.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Beekoli Store: handy finds for pets, travel and everyday life"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Track your order | Beekoli Store"}],["$","meta","14",{"name":"twitter:description","content":"Track your Beekoli Store order with your order number and the email address you used at checkout."}],["$","meta","15",{"name":"twitter:image","content":"https://thebeekoli.com/brand/share-1200x630.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"Beekoli Store: handy finds for pets, travel and everyday life"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.3b_b4dsjkl1_o.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","20",{"rel":"icon","href":"/icon.png?icon.13zpfs1k4tum3.png","sizes":"512x512","type":"image/png"}],["$","link","21",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0pv13hiuh46zu.png","sizes":"180x180","type":"image/png"}],["$","$L15","22",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"jbmbd3seqqoiBfnILgVBq"}
+f:null
+17:true
+8:300
+8:C
+a:"$undefined"
+6:"$undefined"
+16:"$undefined"
+10:"$undefined"

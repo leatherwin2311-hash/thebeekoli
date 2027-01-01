@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/2jhy5b4_dzd3n.css","style"]
+:HL["/_next/static/media/06d33a55ad5ed9fc-s.p.0br57-2k32fwc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"handle","t":"d","k":"insulated-dog-water-bottle-32-oz","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"products","h":262208,"c":"$Q2"}]]
+0:{"b":"jbmbd3seqqoiBfnILgVBq","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

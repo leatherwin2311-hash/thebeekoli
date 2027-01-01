@@ -1,0 +1,55 @@
+# Beekoli Store
+
+> Useful everyday products at honest prices, with free US shipping. Free standard shipping to the 48 contiguous US states and DC; delivery in 4–14 business days; 30-day returns. Prices in USD.
+
+## Products
+- [Bluetooth Sleep Mask with Built-In Headphones, 3D Eye Mask with Adjustable Strap](https://thebeekoli.com/products/bluetooth-sleep-mask-with-headphones/): $18.99. Listen in bed or on a plane without earbuds
+- [Cat Cave Bed with Donut Tunnel, Round Felt Cat Bed with Zipper for Kittens and Small Cats](https://thebeekoli.com/products/cat-cave-bed-donut-tunnel/): $26.99. Covered felt tunnel to hide, nap or play in
+- [Cat Window Perch with Suction Cups, Hanging Cat Hammock Bed, 22 x 14 in](https://thebeekoli.com/products/cat-window-hammock/): $17.99. Hangs on your window with suction cups
+- [Dog Coat for Medium and Large Dogs, Padded Winter Dog Jacket with High Collar](https://thebeekoli.com/products/dog-winter-coat-for-large-dogs/): $21.99. Padded coat that covers the back, chest, neck and front legs
+- [Dog Grooming Hammock for Nail Trimming, Cat and Dog Sling with 2 Hooks](https://thebeekoli.com/products/dog-grooming-hammock-for-nail-trimming/): $12.99. Legs hang free through four openings
+- [Dog Leash Holder for Wall with 3 Hooks, Black Metal Dog Silhouette Rack for Entryway, 7.8 x 6 in](https://thebeekoli.com/products/dog-leash-wall-holder/): $14.99. Three hooks for a leash, keys and other light items
+- [Dog Lick Mat with Spatula, Silicone Slow Feeder with Suction Cups, 3 Textures, 7.8 in](https://thebeekoli.com/products/dog-lick-mat-with-spatula/): $13.99. Lick mat plus spreading spatula
+- [Dog Seat Belt for Car, 2 Pack Adjustable Nylon Tether with Swivel Snap Hook, Black](https://thebeekoli.com/products/dog-seat-belt-for-car/): $11.99. Two straps in the pack, for two dogs or two cars
+- [Double Dog Leash, Retractable, 10 ft for Two Small Dogs, with Flashlight and Bag Holder](https://thebeekoli.com/products/double-dog-leash-retractable/): $27.99. Walk two small dogs with one handle
+- [Floor Scrub Brush with Long Handle, Shower Scrubber and Floor Squeegee](https://thebeekoli.com/products/floor-scrub-brush-with-long-handle/): $17.99. Stiff bristles on three sides reach corners and door tracks
+- [Indoor Dog Potty Tray with Removable Grate, Puppy Training Toilet with Raised Edges, 25.6 x 19.7 in](https://thebeekoli.com/products/dog-potty-tray-with-removable-grate/): $26.99. Removable mesh grate lets liquid drain into the tray
+- [Insulated Dog Water Bottle 32 oz with 2 Bowls, Stainless Steel Travel Bottle for Walks and Hikes](https://thebeekoli.com/products/insulated-dog-water-bottle-32-oz/): $31.99. 32 oz insulated stainless steel bottle
+- [Magnetic Gym Bag with Water Bottle Holder, Crossbody Sling for Phone and Keys](https://thebeekoli.com/products/magnetic-gym-bag-with-bottle-holder/): $24.99. Magnets in the back hold it to flat, bare steel
+- [Makeup Brush Set, 7 Pieces, Soft Synthetic Bristles for Face and Eyes, Diamond Handles](https://thebeekoli.com/products/diamond-handle-makeup-brush-set/): $13.99. 7 brushes: 4 for the face, 3 for eyes and detail
+- [Makeup Case with Mirror and Lights, Small Rechargeable Travel Makeup Box in Pink or Green](https://thebeekoli.com/products/makeup-case-with-mirror-and-lights/): $22.99. LED mirror with cool, neutral and warm light
+- [Small Crossbody Bag for Women, Faux Leather Barrel Bag with Top Handle](https://thebeekoli.com/products/small-crossbody-bag-with-top-handle/): $21.99. Carry by the top handle or wear it crossbody
+- [Tactical Dog Harness with Handle for Medium and Large Dogs, Adjustable MOLLE Vest, 1000D Fabric](https://thebeekoli.com/products/tactical-dog-harness-with-handle/): $33.99. Rubber-wrapped top handle to steady or guide your dog at curbs, cars and trails
+- [Travel Neck Pillow, Memory Foam Airplane Pillow with Adjustable Wrap and Carry Bag](https://thebeekoli.com/products/travel-neck-pillow/): $17.79. Memory foam that wraps around and supports your chin
+- [Travel Toiletry Bag for Women, Quilted Hanging Makeup Bag with Top Handle and Dividers](https://thebeekoli.com/products/quilted-travel-toiletry-bag/): $18.49. About 12.6 x 6.5 x 6.5 in with fabric dividers
+
+## Guides
+- [12 Easy Lick Mat Recipes for Dogs, and What to Avoid](https://thebeekoli.com/blogs/guides/lick-mat-recipes-for-dogs/): Simple toppings from yogurt to pumpkin, how much to use by dog size, and the foods to keep off the mat.
+- [Cat Water Fountain Guide: How to Choose, Set Up and Clean One](https://thebeekoli.com/blogs/guides/cat-water-fountain-guide/): How much water a cat needs, which size and material to pick, and how to clean a fountain properly.
+- [Travel Toiletries: What to Pack and How to Pack a Toiletry Bag](https://thebeekoli.com/blogs/guides/travel-toiletries-packing-guide/): A copy-and-use packing list, carry-on liquid limits in the US, UK, EU and Canada, and how to stop leaks.
+- [How to Trim Dog Nails at Home, Step by Step](https://thebeekoli.com/blogs/guides/how-to-trim-dog-nails-at-home/): Where to cut, what to do with black nails, how to stop bleeding, and how to help a dog that hates it.
+- [How to Measure a Dog for a Harness (Chest, Neck and Fit)](https://thebeekoli.com/blogs/guides/how-to-measure-a-dog-for-a-harness/): Two measurements, five minutes and a two-finger check. How to get the right harness size the first time.
+- [How to Use a Dog Seat Belt in the Car, Step by Step](https://thebeekoli.com/blogs/guides/how-to-use-a-dog-seat-belt/): Where the buckle goes, what to clip it to, how short to set it, and how to get your dog used to it.
+
+## Videos
+- [How to Put On a Tactical Dog Harness and Pick the Right Size](https://thebeekoli.com/videos/how-to-put-on-a-tactical-dog-harness/): How to put on a tactical dog harness, check the fit with two fingers, measure your dog for the right size, what the handle is for and who should skip it.
+- [How to Put a Dog Seat Belt On in 6 Steps](https://thebeekoli.com/videos/dog-seat-belt-6-steps/): A short, under one minute guide to putting a dog seat belt on: the six steps from the buckle slot to the harness ring.
+- [Dog Lick Mat with Spatula: Spread and Serve](https://thebeekoli.com/videos/how-to-use-a-dog-lick-mat/): Spreading soft food over a textured dog lick mat with a spatula, then a dog licking it off the mat.
+- [How to Set Up a Cat Window Hammock (Suction Cups, No Drilling)](https://thebeekoli.com/videos/how-to-set-up-a-cat-window-hammock/): See a cat window hammock fitted to the glass with suction cups, then a cat using it. No drilling and no floor space needed.
+- [What Fits in This Quilted Toiletry Bag? Hook, Dividers, 7 Prints](https://thebeekoli.com/videos/what-fits-in-a-quilted-toiletry-bag/): A look inside the quilted travel toiletry bag: zip-open lid with a clear pocket, fabric dividers, a metal hanging hook and a padded top handle.
+- [How to Use a Dog Seat Belt: 6 Steps + 4 Mistakes to Avoid](https://thebeekoli.com/videos/how-to-use-a-dog-seat-belt/): How to use a dog seat belt in the car, shown in six steps, plus four mistakes to avoid when you clip it to your dog's harness.
+
+## Official profiles
+- [YouTube](https://www.youtube.com/@thebeekoli)
+- [Instagram](https://www.instagram.com/beekoliglobal/)
+- [Facebook](https://www.facebook.com/thebeekolistore)
+- [Pinterest](https://www.pinterest.com/thebeekoli/)
+
+## Policies and help
+- [Contact us](https://thebeekoli.com/pages/contact/)
+- [About us](https://thebeekoli.com/pages/about-us/)
+- [Track your order](https://thebeekoli.com/pages/track-order/)
+- [Shipping policy](https://thebeekoli.com/policies/shipping-policy/)
+- [Refund and return policy](https://thebeekoli.com/policies/refund-policy/)
+- [Privacy policy](https://thebeekoli.com/policies/privacy-policy/)
+- [Terms of service](https://thebeekoli.com/policies/terms-of-service/)

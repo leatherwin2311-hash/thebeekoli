@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3bd_0t3eamnq1.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+e:I[97367,["$3"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:T4db,<p>Questions about a product or an order? We're happy to help. Please include your order number if you have one.</p><h2>How to reach us</h2><ul><li><strong>Email:</strong> <a href="mailto:support@thebeekoli.com">support@thebeekoli.com</a></li><li><strong>Support hours:</strong> Monday to Saturday, 10:00 am to 7:00 pm India time (12:30 am to 9:30 am US Eastern)</li><li><strong>Reply time:</strong> we answer every message within 1 business day</li></ul><h2>Business details</h2><p>Beekoli Store is operated by <strong>Rahul Dubey, trading as Karma Global Retailer</strong>, a sole proprietorship registered in India.<br>Registered address: 27/2C/3, Bhulai Ka Pura, Teliyarganj, Prayagraj, Uttar Pradesh 211004, India</p><p><strong>Please don't send returns to this address.</strong> Our products don't ship from here, and returns go to a US address. See our <a href="/policies/refund-policy/">Refund and return policy</a> for how to start a return.</p><h2>Order help</h2><ul><li>Where's my order? <a href="/pages/track-order/">Track your order</a></li><li>Delivery times and costs: <a href="/policies/shipping-policy/">Shipping policy</a></li><li>Returns and refunds: <a href="/policies/refund-policy/">Refund and return policy</a></li></ul>b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"crumbs","children":[["$","$Lc",null,{"href":"/","children":"Home"}]," / ","Contact us"]}],["$","article",null,{"className":"prose","children":[["$","h1",null,{"children":"Contact us"}],false,["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$d"}}]]}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"contact","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"pages","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#161616"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact us | Beekoli Store"}],["$","meta","1",{"name":"description","content":"Email Beekoli Store with a question about a product or an order. We answer every message within 1 business day."}],["$","link","2",{"rel":"canonical","href":"https://thebeekoli.com/pages/contact/"}],["$","meta","3",{"property":"og:title","content":"Contact us | Beekoli Store"}],["$","meta","4",{"property":"og:description","content":"Email Beekoli Store with a question about a product or an order. We answer every message within 1 business day."}],["$","meta","5",{"property":"og:site_name","content":"Beekoli Store"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:image","content":"https://thebeekoli.com/brand/share-1200x630.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Beekoli Store: handy finds for pets, travel and everyday life"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Contact us | Beekoli Store"}],["$","meta","14",{"name":"twitter:description","content":"Email Beekoli Store with a question about a product or an order. We answer every message within 1 business day."}],["$","meta","15",{"name":"twitter:image","content":"https://thebeekoli.com/brand/share-1200x630.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"Beekoli Store: handy finds for pets, travel and everyday life"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.3b_b4dsjkl1_o.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","20",{"rel":"icon","href":"/icon.png?icon.13zpfs1k4tum3.png","sizes":"512x512","type":"image/png"}],["$","link","21",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0pv13hiuh46zu.png","sizes":"180x180","type":"image/png"}],["$","$L16","22",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"jbmbd3seqqoiBfnILgVBq"}
+10:null
+18:true
+8:300
+8:C
+a:"$undefined"
+6:"$undefined"
+17:"$undefined"
+11:"$undefined"
